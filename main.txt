@@ -1,0 +1,14 @@
+# def generate_video_ad(recommendation: dict) -> dict:
+#     """
+#     추천된 노트북 정보를 바탕으로
+#     SNS 광고 영상용 스크립트를 생성한다.
+#     """
+#     pass
+
+# b_video_ad/
+# │
+# ├─ video_ad_service.py      # 핵심 로직 (LLM 호출)
+# ├─ video_prompt.txt         # 광고 영상 프롬프트
+# ├─ video_schema.py          # 출력 구조 정의
+# └─ streamlit_app.py         # Streamlit 재생 UI
+
